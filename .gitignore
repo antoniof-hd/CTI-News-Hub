@@ -1,0 +1,25 @@
+# Variaveis de ambiente (contem secrets)
+.env
+
+# Banco de dados local
+news_bot.db
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/

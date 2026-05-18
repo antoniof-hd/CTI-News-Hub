@@ -1,0 +1,6 @@
+discord.py>=2.3.2
+feedparser>=6.0.10
+aiohttp>=3.9.1
+beautifulsoup4>=4.12.2
+python-dotenv>=1.0.0
+APScheduler>=3.10.4
